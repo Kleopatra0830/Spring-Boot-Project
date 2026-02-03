@@ -1,0 +1,51 @@
+:root {
+  --bg: #faf8f5;
+  --surface: #ffffff;
+  --border: #e8e4de;
+  --text: #1a1915;
+  --text-muted: #6b6560;
+  --accent: #c45c26;
+  --accent-hover: #a34a1e;
+  --success: #2d6a4f;
+  --warning: #b8860b;
+  --error: #c1121f;
+  --radius: 10px;
+  --shadow: 0 2px 12px rgba(26, 25, 21, 0.06);
+  --font: 'Outfit', system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+}
+a:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
+button {
+  font-family: var(--font);
+  cursor: pointer;
+}
+
+input, textarea {
+  font-family: var(--font);
+}

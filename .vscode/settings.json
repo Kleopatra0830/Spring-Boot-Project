@@ -1,0 +1,7 @@
+{
+  "java.project.sourcePaths": [
+    "async-order-service/src/main/java",
+    "eduflow/src/main/java"
+  ],
+  "java.configuration.updateBuildConfiguration": "automatic"
+}
